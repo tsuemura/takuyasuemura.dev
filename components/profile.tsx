@@ -311,6 +311,18 @@ export function Profile({ initialLang }: { initialLang: Lang }) {
         <section className="mb-12">
           <h2 className="text-2xl font-semibold text-black mb-4">{t(text.contact, lang)}</h2>
           <div className="flex flex-wrap gap-6">
+            <a href="https://blog.takuyasuemura.dev" className="text-gray-600 hover:text-black transition-colors">
+              Blog
+            </a>
+            <a href="https://qiita.com/tsuemura" className="text-gray-600 hover:text-black transition-colors">
+              Qiita
+            </a>
+            <a href="https://zenn.dev/tsuemura" className="text-gray-600 hover:text-black transition-colors">
+              Zenn
+            </a>
+            <a href="https://speakerdeck.com/tsuemura" className="text-gray-600 hover:text-black transition-colors">
+              Speaker Deck
+            </a>
             <a href="https://github.com/tsuemura" className="text-gray-600 hover:text-black transition-colors">
               GitHub
             </a>

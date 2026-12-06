@@ -27,7 +27,7 @@ export const text = {
   workExperience: { en: "Work Experience", ja: "職歴" },
   publications: { en: "Publications & Talks", ja: "執筆・登壇" },
   combinedHeading: { en: "Work Experience, Publications & Talks", ja: "職歴・執筆・登壇" },
-  contact: { en: "Contact", ja: "連絡先" },
+  contact: { en: "Links", ja: "リンク" },
   present: { en: "Present", ja: "現在" },
   work: { en: "Work", ja: "職歴" },
 } satisfies Record<string, L>
